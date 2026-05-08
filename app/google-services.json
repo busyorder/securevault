@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "804034440317",
+    "firebase_url": "https://vault-d8842-default-rtdb.firebaseio.com",
+    "project_id": "vault-d8842",
+    "storage_bucket": "vault-d8842.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:804034440317:android:68bfee741bbd3085e2d514",
+        "android_client_info": {
+          "package_name": "com.busyorder.securevault"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnXl2DV4NCWXKPmYCsIPfxvGNH2HNSk3A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
